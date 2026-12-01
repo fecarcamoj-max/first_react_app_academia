@@ -5,6 +5,9 @@ import UserCard from "./UserCard";
 import ProductCard from "./ProductCard";
 import OrderSummary from "./OrderSummary";
 import Counter from "./Counter";
+import ToggleMessage from "./ToggleMessage";
+import LikeButton from "./LikeButton";
+import MessageCounter from "./MessageCounter";
 
 function App(){
   
@@ -28,7 +31,10 @@ function App(){
             />
 
               <Counter/>
-              
+              <ToggleMessage />
+              <LikeButton />
+              <MessageCounter />
+
               <OrderSummary
                 orderId={789}
                 totalPrice={100.6}
