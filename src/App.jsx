@@ -8,6 +8,8 @@ import Counter from "./Counter";
 import ToggleMessage from "./ToggleMessage";
 import LikeButton from "./LikeButton";
 import MessageCounter from "./MessageCounter";
+import NameInput from "./NameInput";
+import LoginForm from "./LoginForm";
 
 function App(){
   
@@ -34,6 +36,9 @@ function App(){
               <ToggleMessage />
               <LikeButton />
               <MessageCounter />
+              <NameInput />
+
+              <LoginForm />
 
               <OrderSummary
                 orderId={789}
