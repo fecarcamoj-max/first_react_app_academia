@@ -3,6 +3,7 @@ import Content from "./Content";
 import Footer from "./Footer";
 import UserCard from "./UserCard";
 import ProductCard from "./ProductCard";
+import UserProfileForm from "./UserProfileForm";
 import OrderSummary from "./OrderSummary";
 import Counter from "./Counter";
 import ToggleMessage from "./ToggleMessage";
@@ -71,6 +72,7 @@ function App(){
                 isAvailable={false}
               />
             <Content />
+            <UserProfileForm />
             <Footer />
 
             <hr></hr>
