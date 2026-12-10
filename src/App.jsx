@@ -4,6 +4,7 @@ import Footer from "./Footer";
 import UserCard from "./UserCard";
 import ProductCard from "./ProductCard";
 import UserProfileForm from "./UserProfileForm";
+import UserAccess from "./UserAccess";
 import OrderSummary from "./OrderSummary";
 import Counter from "./Counter";
 import ToggleMessage from "./ToggleMessage";
@@ -11,6 +12,7 @@ import LikeButton from "./LikeButton";
 import MessageCounter from "./MessageCounter";
 import NameInput from "./NameInput";
 import LoginForm from "./LoginForm";
+import TaskBoard from "./TaskBoard";
 
 function App(){
   
@@ -40,6 +42,8 @@ function App(){
               <NameInput />
 
               <LoginForm />
+
+              <TaskBoard />
 
               <OrderSummary
                 orderId={789}
@@ -73,6 +77,7 @@ function App(){
               />
             <Content />
             <UserProfileForm />
+            <UserAccess />
             <Footer />
 
             <hr></hr>
