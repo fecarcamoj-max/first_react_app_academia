@@ -1,18 +1,19 @@
-import Header from "./Header";
+import { Link } from "react-router-dom";
+import Header from "../components/Header";
 import Content from "./Content";
-import Footer from "./Footer";
-import UserCard from "./UserCard";
-import ProductCard from "./ProductCard";
-import UserProfileForm from "./UserProfileForm";
-import UserAccess from "./UserAccess";
-import OrderSummary from "./OrderSummary";
-import Counter from "./Counter";
-import ToggleMessage from "./ToggleMessage";
-import LikeButton from "./LikeButton";
-import MessageCounter from "./MessageCounter";
-import NameInput from "./NameInput";
-import LoginForm from "./LoginForm";
-import TaskBoard from "./TaskBoard";
+import Footer from "../components/Footer";
+import UserCard from "../components/UserCard";
+import ProductCard from "../components/ProductCard";
+import UserProfileForm from "../components/UserProfileForm";
+import UserAccess from "../components/UserAccess";
+import OrderSummary from "../components/OrderSummary";
+import Counter from "../components/Counter";
+import ToggleMessage from "../components/ToggleMessage";
+import LikeButton from "../components/LikeButton";
+import MessageCounter from "../components/MessageCounter";
+import NameInput from "../components/NameInput";
+import LoginForm from "../components/LoginForm";
+import TaskBoard from "../components/TaskBoard";
 
 function Home(){
   
@@ -29,6 +30,7 @@ function Home(){
   const nombre = "Fabian";
   return (
  <>
+            <Link to="/content">Enlace a Contenido</Link>
             <Header 
               nextYear={nextYear}
               nombre={nombre}
