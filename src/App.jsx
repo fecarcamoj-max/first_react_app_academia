@@ -13,6 +13,7 @@ import MessageCounter from "./MessageCounter";
 import NameInput from "./NameInput";
 import LoginForm from "./LoginForm";
 import TaskBoard from "./TaskBoard";
+import {Routes, Router} from "react-router-dom"
 
 function App(){
   
@@ -28,6 +29,12 @@ function App(){
   const nextYear = yearNumber + 1;
   const nombre = "Fabian";
   return (
+
+        <Routes>
+          <Router path={"Productos"} element={ <Header/>} />
+        </Routes>
+      
+/*
           <>
             <Header 
               nextYear={nextYear}
@@ -92,8 +99,22 @@ function App(){
             <br></br> Largo del mensaje {message.length}
             <br></br> {courseName} - {lessonNumber}
           </>
+          */
         )
     ;
 }
 
 export default App;
+
+/**
+ * import { Routes, Route } from "react-router-dom"
+function App() {
+return (
+<Routes>
+<Route path="/" element={<Home />} />
+<Route path="/about" element={<About />} />
+</Routes>
+)
+}
+ * 
+ */
