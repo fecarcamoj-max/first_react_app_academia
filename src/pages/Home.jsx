@@ -14,6 +14,7 @@ import MessageCounter from "../components/MessageCounter";
 import NameInput from "../components/NameInput";
 import LoginForm from "../components/LoginForm";
 import TaskBoard from "../components/TaskBoard";
+import AutoMessage from "../components/AutoMessage";
 
 function Home(){
   
@@ -46,6 +47,7 @@ function Home(){
               <LoginForm />
 
               <TaskBoard />
+              <AutoMessage />
 
               <OrderSummary
                 orderId={789}

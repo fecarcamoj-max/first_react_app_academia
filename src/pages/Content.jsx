@@ -1,11 +1,16 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import Timer from "../components/Timer"
 
 function Content(){
 
     const [count, setCount] = useState(0);
     const [valor, setValor] = useState(false);
+    const [theme, setTheme] = useState(() => {
+        return localStorage.getItem("theme") || "Light";
+    });
 
+    // Mount
     useEffect(() => {
         console.log("Componente montado por una sola vez");
     }, []); // [] ARREGLO DE DEPENDENCIA, DEPENDECY ARRAY. -> se ejecuta una sola vez. mount - 1era vez into page.
@@ -16,6 +21,7 @@ function Content(){
         console.log("Hola Mundo desde el useEffect");
     }); // Sin dependency array => Se ejecuta después de cada render del componente.
 
+    // Update
     useEffect(() =>{
         alert("valor ha sido cambiado "+valor);
         document.title = `CT cl: ${count}`
@@ -26,6 +32,20 @@ function Content(){
     // valor = prioridad 1, valor2 = prioridad2,...valorN = prioridadN.
     // dependency array = OBJETO JSON. = Persona completa.
 
+    useEffect(() => {
+        function handleResize() {
+            console.log("W: "+ window.innerWidth+" H: "+window.innerHeight)
+        }
+
+        window.addEventListener("resize", handleResize)
+        return () => window.removeEventListener("resize", handleResize)
+    }, [])
+
+    useEffect(() => {
+        alert("Tema actual "+theme)
+        localStorage.setItem("theme", theme)
+    }, [theme])
+
     return (
     <>
         <p>Contenido</p>
@@ -34,7 +54,17 @@ function Content(){
             setCount(count + 1)
             setValor(!valor)
         }}>Cambiar valor</button>
+
+        <button onClick={()=>{
+            setTheme("Light")
+        }}>Tema Light</button>
+
+        <button onClick={()=>{
+            setTheme("Dark")
+        }}>Tema Dark</button>
+
         <Link to="/">Volver al Home</Link>
+        <Timer />
     </>)
 }
 
